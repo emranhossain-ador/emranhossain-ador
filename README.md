@@ -13,6 +13,18 @@
 I'm a Full Stack Web Developer specializing in React, Next.js, TypeScript, Node.js, and Express.js, with a strong foundation in PHP and Laravel. I have experience building modern, responsive web applications, developing RESTful APIs, and implementing secure authentication using Better Auth and JWT. I also work with MongoDB and MySQL for database management and Stripe for payment integration. I enjoy solving real-world problems, writing clean and maintainable code, and continuously improving performance, design, and user experience.
 
 
+### Developer & Builder | Turning Ideas into Clean, Reliable Software
+
+- 🌱 Currently focusing on: **[Add your core domain, e.g., Web Apps / Backend / AI / Mobile]**
+- 🛠️ Core Tech Stack: **[e.g., JavaScript / TypeScript, Python, React, Node.js, Git]**
+- 📫 Reach me at: **[Add email or LinkedIn/portfolio link]**
+
+---
+
+### 📌 What You'll Find Here
+- **Featured Projects:** Check out my pinned repositories for practical builds, tools, and experiments.
+- **Clean & Documented Code:** Focused on readability, maintainability, and real-world problem solving.
+
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/emranhossain.ador) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/emran-hossain-ador) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:emranhossain.ador@gmail.com) 
