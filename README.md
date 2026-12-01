@@ -10,7 +10,7 @@
 
 
 # 💫 About Me:
-I’m a web developer specializing in PHP and Laravel, with experience in Livewire, REST APIs, and modern frontend tools like Tailwind CSS and JavaScript. I enjoy building practical systems and continuously improving performance, design, and user experience.
+I'm a Full Stack Web Developer specializing in React, Next.js, TypeScript, Node.js, and Express.js, with a strong foundation in PHP and Laravel. I have experience building modern, responsive web applications, developing RESTful APIs, and implementing secure authentication using Better Auth and JWT. I also work with MongoDB and MySQL for database management and Stripe for payment integration. I enjoy solving real-world problems, writing clean and maintainable code, and continuously improving performance, design, and user experience.
 
 
 
